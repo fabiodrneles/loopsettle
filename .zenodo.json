@@ -26,5 +26,6 @@
       "scheme": "url"
     }
   ],
-  "language": "eng"
+  "language": "eng",
+  "version": "0.3.0"
 }
