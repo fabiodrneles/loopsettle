@@ -370,3 +370,16 @@ Cada entrada: o que foi decidido, alternativas, por quê, e como reverter.
 - **Alternativas:** um gêmeo em português (dobra o trabalho num texto que será reescrito); escrever
   em português e traduzir no fim.
 - **Reverter:** criar `paper/preprint-liquidity-floor.pt-BR.md` e tirar a entrada da lista.
+
+## D32 — A licença continua Apache-2.0
+- **Decisão:** o arquivo `LICENSE` é a Apache License 2.0, como declaram todos os manifestos, o
+  `CITATION.cff`, o `.zenodo.json` e o README. Uma edição feita no GitHub em 13/11/2026 tinha trocado
+  o arquivo pelo texto da GPL v3; o dono pediu a opção mais profissional, e ela foi restaurada.
+- **Por quê:** uma licença permissiva deixa bancos centrais, bancos e fintechs rodarem a ferramenta
+  nos próprios dados de pagamento e incorporá-la a sistemas internos sem abrir esses sistemas, que é
+  o uso para o qual o estudo foi feito (`loopsettle bound`); traz concessão explícita de patente; o
+  JOSS e o Zenodo a aceitam; e é o que o projeto declarou desde o início (CLAUDE.md, seção 3).
+- **Alternativas:** GPL v3 (copyleft: qualquer derivado distribuído também precisa ser GPL, o que
+  afasta a adoção por instituições); MIT (permissiva, sem concessão de patente).
+- **Reverter:** trocar o `LICENSE` e o campo `license` em `Cargo.toml`, `web/package.json`,
+  `CITATION.cff`, `.zenodo.json` e o selo e a seção do README, num commit só.

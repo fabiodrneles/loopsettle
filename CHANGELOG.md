@@ -6,6 +6,13 @@ whose results changed.
 
 ## [Unreleased]
 
+## [0.3.0] — 2026-12-17
+
+The Bank of Finland design, a value distribution that follows the central bank's public
+percentiles, and the first draft of the paper on the liquidity floor. **Every calibrated result
+changed** (D30, REVIEW 99); the central claim holds and is stronger. Results were regenerated with
+code `b8fec3d` (version 0.2.0 at the time; the numbers are the same in 0.3.0).
+
 ### Added
 - `bof-replication` experiment: the design of Koponen & Soramäki (1998) and Bech & Soramäki
   (2001) on the Pix scenario and on a large-value one (liquidity levels between LB and UB, delay
@@ -26,6 +33,12 @@ whose results changed.
   (REVIEW 99): micro-cycle savings 0.0116% → 0.0017% of UB, 10 s floor 0.041% → 0.028%, one daily
   netting 7.8% → 14.4%; the WP 619 receiver-bias fit moved from σ = 1.0 to 0.4–0.8. Claims,
   README and METHODOLOGY updated. `scenario.amounts_fit = "mean"` restores the old calibration.
+- The paper draft states one **Liquidity Floor theorem** with two parts (bound, tightness), a
+  proposition (link with the classic bounds) and a corollary (window form).
+
+### Fixed
+- `LICENSE` is Apache-2.0 again, as declared in `Cargo.toml`, `package.json`, `CITATION.cff`,
+  `.zenodo.json` and the README (an edit on GitHub had replaced it with the GPL v3 text; D32).
 
 ## [0.2.0] — 2026-11-12
 

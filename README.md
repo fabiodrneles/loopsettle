@@ -6,7 +6,7 @@
   <a href="LICENSE"><img alt="License: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-blue.svg"></a>
   <img alt="Rust" src="https://img.shields.io/badge/core-Rust-b7410e.svg">
   <img alt="WebAssembly" src="https://img.shields.io/badge/browser-WebAssembly-654ff0.svg">
-  <img alt="Version 0.2.0" src="https://img.shields.io/badge/version-0.2.0-blue.svg">
+  <img alt="Version 0.3.0" src="https://img.shields.io/badge/version-0.3.0-blue.svg">
   <a href="https://github.com/fabiodrneles/loopsettle/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/fabiodrneles/loopsettle/actions/workflows/ci.yml/badge.svg"></a>
   <img alt="Reproducible" src="https://img.shields.io/badge/results-bit--for--bit%20on%20Linux%20%7C%20Windows%20%7C%20macOS-2ea44f.svg">
   <img alt="Property tests" src="https://img.shields.io/badge/invariants-8%20property%20tests-2ea44f.svg">
@@ -21,7 +21,8 @@
 
 <p align="center">
   <b><a href="#português">Português</a></b> ·
-  <a href="#o-que-há-de-novo-na-versão-020">Novidades 0.2.0</a> ·
+  <a href="#o-que-há-de-novo-na-versão-030">Novidades 0.3.0</a> ·
+  <a href="docs/GUIDE.pt-BR.md">Guia de uso</a> ·
   <a href="results/SUMMARY.pt-BR.md">Resultados</a> ·
   <a href="#instalação-do-zero">Instalação</a> ·
   <a href="docs/METHODOLOGY.pt-BR.md">Metodologia</a> ·
@@ -29,7 +30,8 @@
   <a href="docs/REFERENCES.pt-BR.md">Referências</a>
   <br>
   <b><a href="#english">English</a></b> ·
-  <a href="#whats-new-in-version-020">What's new in 0.2.0</a> ·
+  <a href="#whats-new-in-version-030">What's new in 0.3.0</a> ·
+  <a href="docs/GUIDE.md">User guide</a> ·
   <a href="results/SUMMARY.md">Results</a> ·
   <a href="#installation-from-scratch">Installation</a> ·
   <a href="docs/METHODOLOGY.md">Methodology</a> ·
@@ -54,6 +56,19 @@ transferência. Parte desse dinheiro só "dá voltas" (A paga B, B paga C, C pag
 mede quanto é essa parte,
 quanto dela daria para compensar e, principalmente, **quanto dessa compensação vira liquidez
 economizada de verdade** quando se respeita a ordem em que os pagamentos acontecem.
+
+### O que há de novo na versão 0.3.0
+
+- **O desenho clássico do Banco da Finlândia, no Pix.** Os indicadores de atraso (ρ) e de uso de
+  liquidez (π) de Koponen & Soramäki (1998), a compensação completa das filas e o experimento
+  `bof-replication`. Num sistema de alto valor, a resolução de gridlock de Bech & Soramäki (2001)
+  reduz o atraso em 30%, como no artigo original; no Pix, o mesmo mecanismo não tem efeito
+  significativo (no máximo 2,5%).
+- **Valores do Pix como os do Banco Central.** O gerador passou a reproduzir os percentis do valor
+  de um Pix publicados no Relatório Anual do SPI 2025 (mediana de R$ 36), não só a média. Todos os
+  experimentos foram refeitos; a conclusão principal se manteve e ficou mais forte (D30).
+- **Guia de uso** passo a passo ([`docs/GUIDE.pt-BR.md`](docs/GUIDE.pt-BR.md)) e o rascunho do
+  artigo sobre o **Teorema do Piso de Liquidez** (`paper/`).
 
 ### O que há de novo na versão 0.2.0
 
@@ -859,7 +874,7 @@ os PDFs estão em [`docs/references/`](docs/references/README.pt-BR.md).
 @software{dorneles_loopsettle,
   author  = {Dorneles, Fabio D.},
   title   = {LoopSettle: an open simulator of circular liquidity in instant payment systems},
-  version = {0.2.0},
+  version = {0.3.0},
   url     = {https://github.com/fabiodrneles/loopsettle},
   license = {Apache-2.0}
 }
@@ -892,6 +907,18 @@ NPP (Australia) — every bank must hold cash before every transfer. Part of tha
 around in loops (A pays B, B pays C, C pays A). LoopSettle measures how large that part is, how much of
 it could be netted and, above all, **how much of that netting turns into liquidity actually
 saved** once the order in which payments arrive is respected.
+
+### What's new in version 0.3.0
+
+- **The classic Bank of Finland design, on Pix.** The delay (ρ) and liquidity-usage (π) indicators
+  of Koponen & Soramäki (1998), complete netting of queues and the `bof-replication` experiment. In
+  a large-value system, the Bech & Soramäki (2001) gridlock resolution cuts delay by 30%, as in the
+  original paper; in Pix, the same mechanism has no significant effect (at most 2.5%).
+- **Pix values as the central bank reports them.** The generator now reproduces the percentiles of
+  the value of a Pix published in the SPI annual report 2025 (median R$ 36), not only the mean.
+  Every experiment was rerun; the central claim held and got stronger (D30).
+- A step-by-step **user guide** ([`docs/GUIDE.md`](docs/GUIDE.md)) and the draft of the paper on
+  the **Liquidity Floor theorem** (`paper/`).
 
 ### What's new in version 0.2.0
 
@@ -1687,7 +1714,7 @@ in [`docs/references/`](docs/references/README.md).
 @software{dorneles_loopsettle,
   author  = {Dorneles, Fabio D.},
   title   = {LoopSettle: an open simulator of circular liquidity in instant payment systems},
-  version = {0.2.0},
+  version = {0.3.0},
   url     = {https://github.com/fabiodrneles/loopsettle},
   license = {Apache-2.0}
 }
