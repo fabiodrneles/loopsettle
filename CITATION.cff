@@ -3,12 +3,17 @@ message: "If you use LoopSettle, please cite it as below."
 title: "LoopSettle: an open simulator of circular liquidity in instant payment systems"
 version: 0.3.0
 date-released: 2026-12-17
+doi: 10.5281/zenodo.25313836
 license: Apache-2.0
 authors:
   - family-names: Dorneles
     given-names: Fabio D.
     email: fabiodrneles@gmail.com
 repository-code: "https://github.com/fabiodrneles/loopsettle"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25313836
+    description: "Zenodo archive of version 0.3.0"
 keywords:
   - instant payments
   - Pix
