@@ -7,6 +7,7 @@
   <img alt="Rust" src="https://img.shields.io/badge/core-Rust-b7410e.svg">
   <img alt="WebAssembly" src="https://img.shields.io/badge/browser-WebAssembly-654ff0.svg">
   <img alt="Version 0.3.0" src="https://img.shields.io/badge/version-0.3.0-blue.svg">
+  <a href="https://doi.org/10.5281/zenodo.25313836"><img alt="DOI 10.5281/zenodo.25313836" src="https://zenodo.org/badge/DOI/10.5281/zenodo.25313836.svg"></a>
   <a href="https://github.com/fabiodrneles/loopsettle/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/fabiodrneles/loopsettle/actions/workflows/ci.yml/badge.svg"></a>
   <img alt="Reproducible" src="https://img.shields.io/badge/results-bit--for--bit%20on%20Linux%20%7C%20Windows%20%7C%20macOS-2ea44f.svg">
   <img alt="Property tests" src="https://img.shields.io/badge/invariants-8%20property%20tests-2ea44f.svg">
@@ -875,6 +876,7 @@ os PDFs estão em [`docs/references/`](docs/references/README.pt-BR.md).
   author  = {Dorneles, Fabio D.},
   title   = {LoopSettle: an open simulator of circular liquidity in instant payment systems},
   version = {0.3.0},
+  doi     = {10.5281/zenodo.25313836},
   url     = {https://github.com/fabiodrneles/loopsettle},
   license = {Apache-2.0}
 }
@@ -1715,6 +1717,7 @@ in [`docs/references/`](docs/references/README.md).
   author  = {Dorneles, Fabio D.},
   title   = {LoopSettle: an open simulator of circular liquidity in instant payment systems},
   version = {0.3.0},
+  doi     = {10.5281/zenodo.25313836},
   url     = {https://github.com/fabiodrneles/loopsettle},
   license = {Apache-2.0}
 }

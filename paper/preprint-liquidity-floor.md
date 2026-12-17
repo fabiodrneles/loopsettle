@@ -250,7 +250,7 @@ the design).
 ## Code and data availability
 
 All results are produced by `cargo run --release -p loopsettle-cli -- experiment <name>` in the
-LoopSettle repository, Apache-2.0, archived on Zenodo **[TODO: DOI after the first release]**.
+LoopSettle repository, Apache-2.0, archived on Zenodo (version 0.3.0: https://doi.org/10.5281/zenodo.25313836).
 Public inputs: Banco Central do Brasil Olinda open-data API (Pix statistics, September 2026) and the
 *Relatório Anual do SPI 2025*. No confidential data were used.
 
@@ -265,6 +265,8 @@ Public inputs: Banco Central do Brasil Olinda open-data API (Pix statistics, Sep
   impacts for the Finnish market. Bank of Finland.
 - Johnson, K., McAndrews, J. J. and Soramäki, K. (2004). Economizing on liquidity with deferred
   settlement mechanisms. FRBNY Economic Policy Review 10(3), 51–72.
+- Dorneles, F. D. (2026). LoopSettle: an open simulator of circular liquidity in instant payment
+  systems (version 0.3.0) [software]. Zenodo. https://doi.org/10.5281/zenodo.25313836
 - Koponen, R. and Soramäki, K. (1998). Intraday liquidity needs in a modern interbank payment
   system: a simulation approach. Bank of Finland Studies E:14.
 - Le Boudec, J.-Y. and Thiran, P. (2001). *Network Calculus*. Lecture Notes in Computer Science 2050.
