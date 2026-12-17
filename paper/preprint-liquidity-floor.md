@@ -1,6 +1,6 @@
 # The liquidity floor: how much liquidity can any delay-bounded mechanism save in an instant payment system?
 
-**Fabio D. Dorneles**
+**Fabio D. Dorneles** · ORCID [0009-0000-4820-5265](https://orcid.org/0009-0000-4820-5265)
 
 *Draft for the author and the reviewer (13 Nov 2026). Not for circulation. Every number comes from
 a command in the LoopSettle repository (section 8); the places that need the authors' judgement are

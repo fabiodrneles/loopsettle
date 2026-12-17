@@ -8,6 +8,7 @@ license: Apache-2.0
 authors:
   - family-names: Dorneles
     given-names: Fabio D.
+    orcid: "https://orcid.org/0009-0000-4820-5265"
     email: fabiodrneles@gmail.com
 repository-code: "https://github.com/fabiodrneles/loopsettle"
 identifiers:
